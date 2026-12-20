@@ -3,7 +3,7 @@
 
 package:
   name: r-nimble
-  version: {{ version|replace("-", "_") }}
+  version: '{{ version|replace("-", "_") }}'
 
 source:
   url:
@@ -12,7 +12,7 @@ source:
   sha256: 4fc6001112535c6be6b77e45e67d38a4f3057b557eff375c5ff0ccc5f52d82bc
 
 build:
-  number: 0
+  number: 1
   rpaths:
     - lib/R/lib/
     - lib/
